@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "KUNIM",
+    "slug": "kunim",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": { "supportsTablet": false, "bundleIdentifier": "app.kunim.planner" },
+    "android": { "package": "app.kunim.planner", "permissions": ["POST_NOTIFICATIONS", "VIBRATE"] },
+    "plugins": ["expo-notifications"]
+  }
+}
