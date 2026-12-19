@@ -32,7 +32,9 @@ jobs:
 
       - name: Install npm dependencies
         run: npm install --no-audit --no-fund
-
+      - name: Fix Expo dependency versions
+        run: npx expo install --fix
+      
       - name: Generate native Android project
         run: npx expo prebuild --platform android --no-install
 
